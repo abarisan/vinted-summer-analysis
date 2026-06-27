@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.env
+vinted_summer_bestsellers.csv
